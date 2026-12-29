@@ -9,7 +9,7 @@ export const profile = {
   location: 'Caxias do Sul, RS',
   timeZone: 'America/Sao_Paulo',
   photo: '/eu2026.png',
-  cv: '/CurriculoHenrique2026.pdf',
+  cv: '/CurriculoHenriqueZanella2027.pdf',
   intro:
     'Desenvolvedor fullstack focado em construir aplicações completas, escaláveis e de alto desempenho, das APIs e regras de negócio até a interface, com um cuidado especial pela camada que as pessoas realmente tocam.',
   about: [
